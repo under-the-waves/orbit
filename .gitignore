@@ -2,3 +2,5 @@ node_modules/
 .next/
 data/network.json
 .env.local
+
+.vercel

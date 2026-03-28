@@ -104,10 +104,10 @@ export default function OrgBubble({ org }: OrgBubbleProps) {
         <PersonCard
           key={person.id}
           person={person}
-          style={{
-            left: radius + positions[i].x,
-            top: radius + positions[i].y,
-          }}
+          defaultX={positions[i].x}
+          defaultY={positions[i].y}
+          bubbleRadius={radius}
+          zoom={zoom}
         />
       ))}
     </div>

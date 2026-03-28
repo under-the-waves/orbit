@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 interface AvatarProps {
   src: string | null;
@@ -32,6 +32,11 @@ function Placeholder({ size }: { size: number }) {
 
 export default function Avatar({ src, name, size = 50 }: AvatarProps) {
   const [failed, setFailed] = useState(false);
+
+  // Reset failed state when src changes
+  useEffect(() => {
+    setFailed(false);
+  }, [src]);
 
   if (!src || failed) {
     return <Placeholder size={size} />;

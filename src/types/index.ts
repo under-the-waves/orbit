@@ -37,6 +37,8 @@ export interface Person {
   category: Category;
   metContext: string;
   notes: string;
+  offsetX?: number;
+  offsetY?: number;
 }
 
 export interface OrgState {
